@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
 
 :root {
   font-family: "Geist", sans-serif;
@@ -152,4 +151,13 @@ body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Tap targets: at least 24px tall for small text links */
+.project-case,
+.writing-all,
+.writing-card a,
+.contact-box a {
+  min-height: 24px;
+  padding-block: 4px;
 }
