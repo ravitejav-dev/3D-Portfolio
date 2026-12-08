@@ -1,23 +1,31 @@
 import { useEffect, useRef } from "react";
 import "./styles/Projects.css";
 
-const projects = [
+const projects: {
+  title: string;
+  subtitle: string;
+  description: string;
+  tags: string[];
+  highlight: string;
+  color: string;
+  link?: string;
+}[] = [
   {
     title: "Agentic AI Evaluation Platform",
-    subtitle: "Multi-Agent Orchestration System",
+    subtitle: "Agent Trajectory Analysis",
     description:
-      "Personal project: an agentic AI platform that evaluates LLM outputs using planner, execution, and validation agents. Built-in retry logic, human-in-the-loop escalation, and deterministic evaluation focused on correctness, consistency, and policy alignment.",
-    tags: ["LLM Evaluation", "Multi-Agent", "Python", "Orchestration", "Guardrails"],
-    highlight: "Reliability-First Architecture",
+      "GlobalLogic project: benchmarks LLM and multi-agent behavior on 10K+ test cases a day across containerized sandboxes. Automated retry logic and analysis of tool-call sequences and reasoning traces eliminated 95%+ of silent failures and prevented capability drift across 12+ model iterations.",
+    tags: ["LLM Evaluation", "Multi-Agent", "Python", "LangGraph", "FastAPI", "Docker"],
+    highlight: "10K+ Test Cases a Day",
     color: "#bb86fc",
   },
   {
     title: "AI Developer Tooling Assistant",
-    subtitle: "AI-Native Debugging & Validation Service",
+    subtitle: "Spec-to-Test Automation",
     description:
-      "Personal project: a backend service that helps with config validation, debugging, and log analysis using structured AI reasoning. Produces deterministic structured outputs with error handling, confidence scoring, and API-first access.",
-    tags: ["TypeScript", "REST APIs", "AI Reasoning", "Config Validation", "CI/CD"],
-    highlight: "Deterministic AI Outputs",
+      "GlobalLogic project: a backend service that turns natural-language product specs into structured coding sequences and CI/CD test workflows, with strict output parsing and security guardrails. 30+ automation plugins, used by 8+ internal teams; feature-to-production time down 40%.",
+    tags: ["Python", "TypeScript", "FastAPI", "AWS Lambda", "CI/CD"],
+    highlight: "Used by 8+ Teams",
     color: "#64ffda",
   },
   {
@@ -37,6 +45,16 @@ const projects = [
     tags: ["Synthetic Data", "Python", "Playwright", "QA Automation", "Test Environments"],
     highlight: "48 Personas, 9 Services",
     color: "#4fc3f7",
+  },
+  {
+    title: "Jobify",
+    subtitle: "Job-Application Agent (Personal, Open Source)",
+    description:
+      "Chrome extension and Python app that finds live job postings, checks them against verified evidence, prepares applications, and stops whenever a decision needs a human. Dry run by default; a 40-form accuracy benchmark with hand-labeled answers.",
+    tags: ["Python", "JavaScript", "Chrome Extension", "Agents", "Testing"],
+    highlight: "Code on GitHub",
+    color: "#ff6b9d",
+    link: "https://github.com/ravitejav-dev/Jobify",
   },
 ];
 
@@ -69,7 +87,7 @@ const Projects = () => {
           Featured <span>Projects</span>
         </h2>
         <p className="projects-sub">
-          Personal projects and evaluation systems I've built
+          Evaluation systems I built at GlobalLogic (Client: Google), plus one open-source project
         </p>
       </div>
       <div className="projects-grid">
@@ -90,7 +108,15 @@ const Projects = () => {
               />
               {project.highlight}
             </div>
-            <h3 className="project-title">{project.title}</h3>
+            <h3 className="project-title">
+              {project.link ? (
+                <a href={project.link} target="_blank" rel="noopener noreferrer">
+                  {project.title} ↗
+                </a>
+              ) : (
+                project.title
+              )}
+            </h3>
             <h4 className="project-subtitle">{project.subtitle}</h4>
             <p className="project-desc">{project.description}</p>
             <div className="project-tags">

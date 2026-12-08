@@ -6,15 +6,15 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 const projects = [
   {
     title: "Agentic AI Eval Platform",
-    category: "Personal Multi-Agent LLM Evaluation Project",
+    category: "GlobalLogic Multi-Agent LLM Evaluation Project",
     tools: "LLM Evaluation, Multi-Agent Orchestration, Human-in-the-Loop",
     image: "/images/project-agentic-eval.svg",
     link: "#",
   },
   {
     title: "AI Developer Tooling",
-    category: "Personal AI-Native Debugging Project",
-    tools: "Config Validation, Log Analysis, Structured AI Reasoning",
+    category: "GlobalLogic Spec-to-Test Automation Project",
+    tools: "Spec-to-Test Workflows, CI/CD, 8+ Teams",
     image: "/images/project-developer-tooling.svg",
     link: "#",
   },

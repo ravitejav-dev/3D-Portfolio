@@ -51,9 +51,13 @@ const Scene = () => {
 
       const light = setLighting(scene);
       let progress = setProgress((value) => setLoading(value));
+      // Never keep visitors on the loader: show the page after 5s even if the 3D model is slow.
+      const loaderFallback = setTimeout(() => progress.clear(), 5000);
       const { loadCharacter } = setCharacter(renderer, scene, camera);
 
       loadCharacter().then((gltf) => {
+        clearTimeout(loaderFallback);
+        if (!gltf) progress.clear();
         if (gltf) {
           const animations = setAnimations(gltf);
           hoverDivRef.current && animations.hover(gltf, hoverDivRef.current);

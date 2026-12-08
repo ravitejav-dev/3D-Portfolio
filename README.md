@@ -2,7 +2,7 @@
 
 Software Developer with about 3 years of experience, building LLM evaluation, AI safety and agentic AI testing systems.
 
-🔗 **[View Live Site →](https://3-d-portfolio-navy-nine.vercel.app)**
+🔗 **[View Live Site →](https://raviteja-velanati.vercel.app)**
 
 ---
 
