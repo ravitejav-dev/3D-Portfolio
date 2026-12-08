@@ -4,7 +4,7 @@ import "./styles/Stats.css";
 const stats = [
   { value: 3, suffix: "", label: "Years Experience (Approx.)", decimals: 0 },
   { value: 40, suffix: "+", label: "LLM Edge Cases Found", decimals: 0 },
-  { value: 13, suffix: "", label: "Sandbox Apps Built", decimals: 0 },
+  { value: 24, suffix: "", label: "Agent Test Apps Delivered", decimals: 0 },
   { value: 70, suffix: "%", label: "Lower Sandbox Latency", decimals: 0 },
 ];
 

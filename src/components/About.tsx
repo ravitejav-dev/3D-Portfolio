@@ -14,7 +14,7 @@ const About = () => {
         </p>
         <div className="about-seeking">
           <div className="seeking-pulse" />
-          <span>Seeking AI Engineer roles in LLM evaluation, AI safety and agent testing</span>
+          <span>Seeking AI/ML Engineer and Software Engineer roles: LLM evaluation, AI agents, generative AI and backend</span>
         </div>
         <div className="about-location">
           <span className="loc-icon">📍</span> Newark, California
