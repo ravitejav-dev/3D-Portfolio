@@ -35,7 +35,7 @@ const Certifications = () => {
   return (
     <div className="certs-section">
       <div className="certs-header">
-        <h3 className="certs-title">Certifications</h3>
+        <h2 className="certs-title">Certifications</h2>
         <p className="certs-subtitle">Courses and certificates</p>
       </div>
       <div className="certs-grid" ref={gridRef}>
@@ -47,7 +47,7 @@ const Certifications = () => {
           >
             <div className="cert-icon">{cert.icon}</div>
             <div className="cert-info">
-              <h4 className="cert-name">{cert.title}</h4>
+              <h3 className="cert-name">{cert.title}</h3>
               <span className="cert-issuer">{cert.issuer}</span>
             </div>
             <div className="cert-shine" />

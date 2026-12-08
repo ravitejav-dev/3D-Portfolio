@@ -29,7 +29,8 @@ export default function setSplitText() {
     para.split = new SplitText(para, {
       type: "lines,words",
       linesClass: "split-line",
-    });
+      aria: "none",
+    } as ConstructorParameters<typeof SplitText>[1]);
 
     para.anim = gsap.fromTo(
       para.split.words,

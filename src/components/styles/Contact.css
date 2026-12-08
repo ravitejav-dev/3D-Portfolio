@@ -32,7 +32,7 @@
 
 .contact-cta-sub {
   font-size: 1rem;
-  color: rgba(255, 255, 255, 0.45);
+  color: rgba(255, 255, 255, 0.65);
   margin: 0 0 2rem;
   letter-spacing: 0.02em;
 }
@@ -168,7 +168,9 @@
   justify-content: space-between;
 }
 
-.contact-flex h4 {
+.contact-flex .contact-label {
+  font-size: 1em;
+  text-transform: none;
   font-weight: 500;
   margin: 0;
   opacity: 0.6;
@@ -189,7 +191,7 @@ a.contact-social {
   border-bottom: 1px solid #ccc;
 }
 
-.contact-box h2 {
+.contact-box .contact-built {
   font-weight: 400;
   font-size: 23px;
   margin: 0;
@@ -197,11 +199,11 @@ a.contact-social {
   background: none;
 }
 
-.contact-box h2>span {
+.contact-built>span {
   color: var(--accentColor);
 }
 
-.contact-box h5 {
+.contact-box .contact-copy {
   font-size: 20px;
   font-weight: 500;
   line-height: 20px;
@@ -215,7 +217,7 @@ a.contact-social {
     font-size: 50px;
   }
 
-  .contact-box h2 {
+  .contact-box .contact-built {
     font-size: 20px;
   }
 
@@ -229,7 +231,7 @@ a.contact-social {
     font-size: 40px;
   }
 
-  .contact-box h2 {
+  .contact-box .contact-built {
     font-size: 18px;
   }
 
@@ -252,7 +254,9 @@ a.contact-social {
     margin-bottom: 0px;
   }
 
-  .contact-flex h4 {
+  .contact-flex .contact-label {
+  font-size: 1em;
+  text-transform: none;
     margin-top: 20px;
   }
 

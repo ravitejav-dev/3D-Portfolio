@@ -39,7 +39,7 @@ const Contact = () => {
 
         <div className="contact-flex">
           <div className="contact-box">
-            <h4>Connect</h4>
+            <h3 className="contact-label">Connect</h3>
             <p>
               <a
                 href="mailto:ravitejavelanati11@gmail.com"
@@ -63,7 +63,7 @@ const Contact = () => {
                 LinkedIn — raviteja-velanati
               </a>
             </p>
-            <h4>Education</h4>
+            <h3 className="contact-label">Education</h3>
             <p>
               M.S. Computer Science, Clark University — 2023–2024
             </p>
@@ -72,7 +72,7 @@ const Contact = () => {
             </p>
           </div>
           <div className="contact-box">
-            <h4>Social</h4>
+            <h3 className="contact-label">Social</h3>
             <a
               href="https://github.com/ravitejav-dev"
               target="_blank"
@@ -93,12 +93,12 @@ const Contact = () => {
             </a>
           </div>
           <div className="contact-box">
-            <h2>
+            <p className="contact-built">
               Built by <br /> <span>Raviteja Velanati</span>
-            </h2>
-            <h5>
+            </p>
+            <p className="contact-copy">
               <MdCopyright /> 2026
-            </h5>
+            </p>
           </div>
         </div>
       </div>
