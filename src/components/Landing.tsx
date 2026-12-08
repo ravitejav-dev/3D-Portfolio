@@ -13,6 +13,18 @@ const Landing = ({ children }: PropsWithChildren) => {
               <br />
               <span>VELANATI</span>
             </h1>
+            <p className="hero-pitch">
+              I build and test AI systems: LLM evaluation, AI agents and ML
+              models, for Google AI at GlobalLogic.
+            </p>
+            <div className="hero-actions">
+              <a className="primary" href="/Raviteja_Velanati.pdf" target="_blank" rel="noopener noreferrer" data-cursor="disable">
+                Resume
+              </a>
+              <a href="mailto:ravitejavelanati11@gmail.com" data-cursor="disable">
+                Email me
+              </a>
+            </div>
           </div>
           <div className="landing-info">
             <h3>AI & LLM</h3>
