@@ -41,6 +41,9 @@
   font-weight: 500;
 }
 .navbar-title {
+  background: #0a0e17;
+  padding: 4px 8px;
+  border-radius: 6px;
   font-weight: 700;
   font-size: 14px;
   letter-spacing: 0.2px;
