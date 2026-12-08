@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap");
+:root { --bg: #0a0e17; --card: #111827; --line: #1f2937; --text: #e5e7eb; --muted: #94a3b8; --accent: #5eead4; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Geist", system-ui, sans-serif; line-height: 1.6; }
+a { color: var(--accent); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+.back { display: inline-block; margin-bottom: 36px; text-decoration: none; font-size: 15px; }
+.kicker { color: var(--accent); letter-spacing: 3px; font-size: 13px; text-transform: uppercase; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 10px 0 12px; font-weight: 600; }
+.sub { color: var(--muted); font-size: 18px; margin: 0 0 32px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin: 0 0 44px; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+.stat b { display: block; font-size: 30px; color: var(--accent); font-weight: 600; }
+.stat span { color: var(--muted); font-size: 14px; }
+h2 { font-size: 22px; margin: 44px 0 12px; font-weight: 500; }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+.diagram { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; overflow-x: auto; }
+.diagram svg { display: block; width: 100%; min-width: 640px; height: auto; }
+.caption { color: var(--muted); font-size: 13px; margin-top: 8px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.tags li { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 14px; margin: 0; }
+.note { margin-top: 44px; padding: 16px 18px; border-left: 3px solid var(--accent); background: var(--card); border-radius: 0 10px 10px 0; color: var(--muted); font-size: 15px; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+.cta a { padding: 10px 20px; border-radius: 999px; border: 1px solid var(--accent); text-decoration: none; }
+.cta a.primary { background: var(--accent); color: var(--bg); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

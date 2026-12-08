@@ -9,6 +9,7 @@ import SocialIcons from "./SocialIcons";
 import WhatIDo from "./WhatIDo";
 import Stats from "./Stats";
 import Projects from "./Projects";
+import Writing from "./Writing";
 import Certifications from "./Certifications";
 import setSplitText from "./utils/splitText";
 
@@ -45,6 +46,7 @@ const MainContainer = ({ children }: PropsWithChildren) => {
             <WhatIDo />
             <Career />
             <Projects />
+            <Writing />
             <Suspense fallback={<div>Loading....</div>}>
               <TechStack />
             </Suspense>

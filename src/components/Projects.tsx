@@ -9,6 +9,7 @@ const projects: {
   highlight: string;
   color: string;
   link?: string;
+  caseStudy?: string;
 }[] = [
   {
     title: "Agentic AI Evaluation Platform",
@@ -18,6 +19,7 @@ const projects: {
     tags: ["LLM Evaluation", "Multi-Agent", "Python", "LangGraph", "FastAPI", "Docker"],
     highlight: "10K+ Test Cases a Day",
     color: "#bb86fc",
+    caseStudy: "/work/agentic-ai-evaluation.html",
   },
   {
     title: "AI Developer Tooling Assistant",
@@ -27,6 +29,7 @@ const projects: {
     tags: ["Python", "TypeScript", "FastAPI", "AWS Lambda", "CI/CD"],
     highlight: "Used by 8+ Teams",
     color: "#64ffda",
+    caseStudy: "/work/ai-developer-tooling.html",
   },
   {
     title: "Side-by-Side Evaluation Tooling",
@@ -50,7 +53,7 @@ const projects: {
     title: "Jobify",
     subtitle: "Job-Application Agent (Personal, Open Source)",
     description:
-      "Chrome extension and Python app that finds live job postings, checks them against verified evidence, prepares applications, and stops whenever a decision needs a human. Dry run by default; a 40-form accuracy benchmark with hand-labeled answers.",
+      "Chrome extension and Python app that finds live job postings, checks them against verified evidence, prepares applications, and stops whenever a decision needs a human. Dry run by default. Benchmarked on real application forms with hand-labeled answers: 99.7% field accuracy on 40 forms and 92.5% on 20 unseen ones.",
     tags: ["Python", "JavaScript", "Chrome Extension", "Agents", "Testing"],
     highlight: "Code on GitHub",
     color: "#ff6b9d",
@@ -126,6 +129,11 @@ const Projects = () => {
                 </span>
               ))}
             </div>
+            {project.caseStudy && (
+              <a className="project-case" href={project.caseStudy}>
+                Read the case study →
+              </a>
+            )}
             <div className="project-gradient" />
           </div>
         ))}

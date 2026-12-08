@@ -196,3 +196,14 @@
   text-decoration: none;
   border-bottom: 1px solid var(--project-color);
 }
+
+.project-case {
+  display: inline-block;
+  margin-top: 16px;
+  position: relative;
+  z-index: 2;
+  color: var(--project-color);
+  text-decoration: none;
+  font-size: 15px;
+  border-bottom: 1px solid var(--project-color);
+}
