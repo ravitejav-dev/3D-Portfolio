@@ -411,3 +411,8 @@
     font-size: 18px;
   }
 }
+/* Site is small now: skip the visual loader, keep the intro hook */
+.loading-screen,
+.loading-header {
+  display: none !important;
+}

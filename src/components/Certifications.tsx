@@ -36,7 +36,7 @@ const Certifications = () => {
     <div className="certs-section">
       <div className="certs-header">
         <h3 className="certs-title">Certifications</h3>
-        <p className="certs-subtitle">Industry-recognized credentials</p>
+        <p className="certs-subtitle">Courses and certificates</p>
       </div>
       <div className="certs-grid" ref={gridRef}>
         {certifications.map((cert, index) => (
