@@ -61,7 +61,8 @@ const SocialIcons = () => {
           <a
             href="https://github.com/ravitejav-dev"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
           >
             <FaGithub />
           </a>
@@ -70,7 +71,8 @@ const SocialIcons = () => {
           <a
             href="https://www.linkedin.com/in/raviteja-velanati/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn profile"
           >
             <FaLinkedinIn />
           </a>
@@ -80,7 +82,7 @@ const SocialIcons = () => {
         className="resume-button"
         href="/Raviteja_Velanati.pdf"
         target="_blank"
-        rel="noreferrer"
+        rel="noopener noreferrer"
       >
         <HoverLinks text="RESUME" />
         <span>

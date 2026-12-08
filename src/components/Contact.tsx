@@ -1,5 +1,5 @@
 import { MdArrowOutward, MdCopyright } from "react-icons/md";
-import { FaPhone, FaEnvelope } from "react-icons/fa6";
+import { FaEnvelope } from "react-icons/fa6";
 import "./styles/Contact.css";
 
 const Contact = () => {
@@ -23,13 +23,6 @@ const Contact = () => {
               <span className="contact-button-text">Let's Connect</span>
               <MdArrowOutward />
             </a>
-            <a
-              href="tel:+17748108481"
-              className="contact-button-secondary"
-              data-cursor="disable"
-            >
-              <FaPhone /> Call Me
-            </a>
           </div>
         </div>
 
@@ -38,12 +31,6 @@ const Contact = () => {
             <FaEnvelope />
             <a href="mailto:ravitejavelanati11@gmail.com" data-cursor="disable">
               ravitejavelanati11@gmail.com
-            </a>
-          </div>
-          <div className="contact-quick-item">
-            <FaPhone />
-            <a href="tel:+17748108481" data-cursor="disable">
-              +1 (774) 810-8481
             </a>
           </div>
         </div>
@@ -70,7 +57,7 @@ const Contact = () => {
               <a
                 href="https://www.linkedin.com/in/raviteja-velanati/"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 data-cursor="disable"
               >
                 LinkedIn — raviteja-velanati
@@ -78,10 +65,10 @@ const Contact = () => {
             </p>
             <h4>Education</h4>
             <p>
-              Master's in Computer Science, Clark University — 2023–2024
+              M.S. Computer Science, Clark University — 2023–2024
             </p>
             <p>
-              B.Tech Computer Science, Malla Reddy Engineering — 2018–2022
+              B.Tech Computer Science, Malla Reddy College of Engineering &amp; Management Sciences — 2018–2022
             </p>
           </div>
           <div className="contact-box">
@@ -89,7 +76,7 @@ const Contact = () => {
             <a
               href="https://github.com/ravitejav-dev"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
@@ -98,7 +85,7 @@ const Contact = () => {
             <a
               href="https://www.linkedin.com/in/raviteja-velanati/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
@@ -107,7 +94,7 @@ const Contact = () => {
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Raviteja Velanati</span>
+              Built by <br /> <span>Raviteja Velanati</span>
             </h2>
             <h5>
               <MdCopyright /> 2026

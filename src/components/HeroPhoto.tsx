@@ -14,7 +14,7 @@ const HeroPhoto = () => {
     const finish = () => {
       if (done) return;
       done = true;
-      progress.loaded();
+      progress.clear();
       document
         .querySelectorAll<HTMLElement>(".what-box-in")
         .forEach((el) => (el.style.display = "flex"));

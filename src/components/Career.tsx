@@ -20,17 +20,26 @@ const Career = () => {
               </div>
               <h3>NOW</h3>
             </div>
-            <p>
-              Three projects for Google AI. Responsible AI and agentic evaluation:
-              24 web apps (13 new, 11 upgraded) for testing browser AI agents that
-              caught 40+ edge cases in production Gemini models, an MCP server for
-              AI agents, hybrid RAG retrieval for Gemini chat, and an auditing RPC
-              service that passed 255/255 backend tests. Evaluation plugins and
-              data: ranked #1 of 11 developers in platform throughput. LLM serving:
-              PyTorch vision models for Gemini Nano shrunk about 4x with
-              quantization, ONNX and TensorRT, and speech models with about 15%
-              better word error rate.
-            </p>
+            <div className="career-desc">
+              <h6>Responsible AI, Agentic Evaluation &amp; Security · Dec 2025 to Present</h6>
+              <ul>
+                <li>Delivered 24 TypeScript/Angular apps to test browser AI agents; caught 40+ edge cases in production Gemini models</li>
+                <li>Created an MCP server giving AI agents controlled tools in ReAct loops; built hybrid RAG retrieval for Gemini chat</li>
+                <li>Designed a live auditing RPC service (Python, C++, Cloud Spanner); 255/255 backend tests pass</li>
+                <li>Cut sandbox start-up latency 70% with warm-pool Docker and Kubernetes</li>
+              </ul>
+              <h6>Evaluation Plugins &amp; Data Solutions · Aug 2025 to Sep 2026</h6>
+              <ul>
+                <li>Ranked #1 of 11 developers: 2,000+ batches across 460+ ML data workflows</li>
+                <li>Parallel FFmpeg pipeline: 1,800+ recordings into 40,000+ clips, 10x faster</li>
+              </ul>
+              <h6>LLM Serving &amp; Prompt Engineering · Oct 2024 to Aug 2025</h6>
+              <ul>
+                <li>PyTorch vision models for Gemini Nano, about 4x smaller via quantization, ONNX and TensorRT</li>
+                <li>Speech recognition models with about 15% better word error rate</li>
+                <li>Raised Gemini 2.0 Flash eval pass rate from about 56% to 85% with automated promptfoo tests</li>
+              </ul>
+            </div>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
@@ -41,9 +50,10 @@ const Career = () => {
               <h3>2023</h3>
             </div>
             <p>
-              Built AI-driven NPC behavior systems in Unity (C#) using state
-              machines and behavior trees. Created debugging/iteration tooling
-              and improved runtime stability through profiling and optimizations.
+              Built AI-driven NPC behavior in Unity and C# with finite state
+              machines, behavior trees and MediaPipe pose tracking. Sustained 60+
+              FPS through profiling and memory optimization, and fixed 30+
+              integration defects.
             </p>
           </div>
           <div className="career-info-box">
@@ -55,9 +65,8 @@ const Career = () => {
               <h3>2022</h3>
             </div>
             <p>
-              Developed web applications and backend services in C# and SQL on the
-              .NET full-stack ecosystem, through structured mentoring and technical
-              assessments.
+              Built .NET (C#) REST APIs and background worker services for core
+              web applications, using SQL Server, MySQL and PostgreSQL.
             </p>
           </div>
         </div>
