@@ -4,7 +4,7 @@ const About = () => {
   return (
     <div className="about-section" id="about">
       <div className="about-me">
-        <h3 className="title">About Me</h3>
+        <h2 className="title">About Me</h2>
         <p className="para">
           I build the systems that test whether AI models and agents are safe and
           reliable before they ship. I'm a Software Developer with about 3 years of
