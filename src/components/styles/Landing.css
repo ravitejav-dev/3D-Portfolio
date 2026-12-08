@@ -395,3 +395,10 @@ h2.landing-info-h2 {
     font-size: 75px;
   }
 }
+/* Phones: keep the corner glow's box clear of the RV logo (contrast check) */
+@media screen and (max-width: 767px) {
+  .landing-circle1 {
+    top: -24px;
+    left: -48px;
+  }
+}
