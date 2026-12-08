@@ -5,27 +5,27 @@ const skillCategories = [
   {
     title: "Languages",
     color: "#64ffda",
-    skills: ["Python", "TypeScript", "JavaScript", "C++", "Go", "C#", "SQL"],
+    skills: ["Python", "C++", "TypeScript", "JavaScript", "Go", "Java", "C#", "SQL"],
   },
   {
     title: "AI & Machine Learning",
     color: "#bb86fc",
-    skills: ["LLM Evaluation", "Agentic AI", "AI Safety", "Prompt Engineering", "PyTorch", "LangGraph", "RAG"],
+    skills: ["LLM Evaluation", "LLM-as-a-Judge", "AI Agents", "MCP", "RAG", "LangGraph", "AI Safety", "PyTorch", "Computer Vision", "ONNX", "TensorRT"],
   },
   {
     title: "Cloud & Infrastructure",
     color: "#ff9900",
-    skills: ["Google Cloud Storage", "Docker", "Kubernetes", "CI/CD", "AWS Lambda"],
+    skills: ["GCP", "BigQuery", "Cloud Spanner", "Docker", "Kubernetes", "CI/CD", "AWS Lambda"],
   },
   {
     title: "Backend & Frontend",
     color: "#61dafb",
-    skills: ["Angular", "React", "Node.js", "FastAPI", ".NET"],
+    skills: ["FastAPI", "Spring Boot", "Node.js", ".NET", "REST APIs", "RPC", "Protocol Buffers", "React", "Angular"],
   },
   {
     title: "Data & Tools",
     color: "#4fc3f7",
-    skills: ["Playwright", "Promptfoo", "YAML", "Synthetic Data", "Data Pipelines"],
+    skills: ["Playwright", "promptfoo", "PostgreSQL", "FFmpeg", "Synthetic Data", "Data Pipelines"],
   },
   {
     title: "Practices",
@@ -37,7 +37,7 @@ const skillCategories = [
 const marqueeSkills = [
   "Python", "TypeScript", "LLM Evaluation", "AI Safety", "Agentic AI",
   "Playwright", "Docker", "Kubernetes", "React", "Angular", "PyTorch",
-  "LangGraph", "FastAPI", "Prompt Engineering", "CI/CD", "SQL",
+  "LangGraph", "FastAPI", "Java", "C++", "RAG", "MCP", "CI/CD", "SQL",
 ];
 
 const TechStack = () => {

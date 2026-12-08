@@ -12,7 +12,7 @@ const Contact = () => {
             <span>dependable</span> together.
           </h2>
           <p className="contact-cta-sub">
-            Open to AI Engineer roles in LLM evaluation, AI safety and agent testing.
+            Open to AI/ML Engineer and Software Engineer roles: LLM evaluation, AI agents, generative AI and backend.
           </p>
           <div className="contact-cta-actions">
             <a

@@ -16,15 +16,20 @@ const Career = () => {
             <div className="career-info-in">
               <div className="career-role">
                 <h4>Software Developer</h4>
-                <h5>GlobalLogic (Client: Google) · Remote</h5>
+                <h5>GlobalLogic (Client: Google) · Santa Clara, CA</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Building LLM evaluation infrastructure, synthetic data pipelines and
-              human-in-the-loop tooling for Responsible AI, Trust and Safety, and
-              agentic AI testing. Built 13 sandboxed web apps and ranked #1 of 11
-              developers in platform throughput.
+              Three projects for Google AI. Responsible AI and agentic evaluation:
+              24 web apps (13 new, 11 upgraded) for testing browser AI agents that
+              caught 40+ edge cases in production Gemini models, an MCP server for
+              AI agents, hybrid RAG retrieval for Gemini chat, and an auditing RPC
+              service that passed 255/255 backend tests. Evaluation plugins and
+              data: ranked #1 of 11 developers in platform throughput. LLM serving:
+              PyTorch vision models for Gemini Nano shrunk about 4x with
+              quantization, ONNX and TensorRT, and speech models with about 15%
+              better word error rate.
             </p>
           </div>
           <div className="career-info-box">
