@@ -30,7 +30,7 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Game Developer</h4>
+                <h4>Game Developer Intern</h4>
                 <h5>MassDigi at WPI · Worcester, MA</h5>
               </div>
               <h3>2023</h3>
