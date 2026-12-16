@@ -23,7 +23,7 @@ const Career = () => {
             <div className="career-desc">
               <h4 className="career-project">Responsible AI, Agentic Evaluation &amp; Security · Dec 2025 to Present</h4>
               <ul>
-                <li>Delivered 24 TypeScript/Angular apps to test browser AI agents; caught 40+ edge cases in production Gemini models</li>
+                <li>Delivered 24 TypeScript/Angular apps to test browser AI agents; uncovered 40+ adversarial edge cases</li>
                 <li>Created an MCP server giving AI agents controlled tools in ReAct loops; built hybrid RAG retrieval for Gemini chat</li>
                 <li>Designed a live auditing RPC service (Python, C++, Cloud Spanner); 255/255 backend tests pass</li>
                 <li>Cut sandbox start-up latency 70% with warm-pool Docker and Kubernetes</li>

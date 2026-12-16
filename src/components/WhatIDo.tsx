@@ -92,7 +92,7 @@ const WhatIDo = () => {
               <p>
                 Building reliable AI infrastructure—LLM evaluation frameworks,
                 synthetic data pipelines, and human-in-the-loop workflows that
-                help test AI systems before deployment.
+                help test AI systems before they ship.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">

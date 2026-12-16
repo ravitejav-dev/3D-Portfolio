@@ -15,7 +15,7 @@ const Landing = ({ children }: PropsWithChildren) => {
             </h1>
             <p className="hero-pitch">
               I build and test AI systems: LLM evaluation, AI agents and ML
-              models, for Google AI at GlobalLogic.
+              models, at GlobalLogic (client: Google).
             </p>
             <div className="hero-actions">
               <a className="primary" href="/Raviteja_Velanati.pdf" target="_blank" rel="noopener noreferrer" data-cursor="disable">
